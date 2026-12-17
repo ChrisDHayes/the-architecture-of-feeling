@@ -9,16 +9,16 @@ This exploratory single-artist study spans fifteen studio albums (1981–2023). 
 
 ## Six analytical laboratories
 
-The standalone HTML lab files can be downloaded and opened locally. The filenames below link to source files, not hosted Pages. Each is an analytical instrument, not a confirmatory experiment.
+[Open the hosted research library](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/). Each lab title below opens its interactive experience directly in your browser; the original HTML source files are also available in the repository. Each is an analytical instrument, not a confirmatory experiment.
 
 | Laboratory | Question | Evidence |
 | --- | --- | --- |
-| [01 — Sonic Architecture of Albums](../../docs/research/v4/labs/LAB-01_Sonic_Architecture_of_Albums_v0.1.html) | How consistent are recordings within an album? | [Album statistics](ra02/lab01_album_statistics.json) |
-| [02 — The Beautiful Exceptions](../../docs/research/v4/labs/LAB-02_The_Beautiful_Exceptions_v0.1.html) | Which songs depart from their album, catalogue or nearest neighbours? | [Evidence](ra02/LAB-02_evidence.json) |
-| [03 — The Sound of Success](../../docs/research/v4/labs/LAB-03_The_Sound_of_Success_v0.1.html) | How do acoustic features relate to observed listening activity? | [Evidence](ra02/LAB-03_evidence.json) |
-| [04 — The Shape of Change](../../docs/research/v4/labs/LAB-04_The_Shape_of_Change_v0.1.html) | How do album-level acoustic profiles change across time? | [Evidence](ra02/LAB-04_evidence.json) |
-| [05 — Reach Is Not Resonance](../../docs/research/v4/labs/LAB-05_Reach_Is_Not_Resonance_v0.1.html) | How does the author's declared preference compare with measured listening reach? | [Evidence](ra02/LAB-05_evidence.json) |
-| [06 — Your Architecture of Feeling](../../docs/research/v4/labs/LAB-06_Your_Architecture_of_Feeling_v0.1.html) | How can a listener explore acoustic neighbours without predicting liking? | [Reproduction results](ra02/RA02_results.json) |
+| [01 — Sonic Architecture of Albums](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/labs/LAB-01_Sonic_Architecture_of_Albums_v0.1.html) | How consistent are recordings within an album? | [Album statistics](ra02/lab01_album_statistics.json) |
+| [02 — The Beautiful Exceptions](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/labs/LAB-02_The_Beautiful_Exceptions_v0.1.html) | Which songs depart from their album, catalogue or nearest neighbours? | [Evidence](ra02/LAB-02_evidence.json) |
+| [03 — The Sound of Success](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/labs/LAB-03_The_Sound_of_Success_v0.1.html) | How do acoustic features relate to observed listening activity? | [Evidence](ra02/LAB-03_evidence.json) |
+| [04 — The Shape of Change](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/labs/LAB-04_The_Shape_of_Change_v0.1.html) | How do album-level acoustic profiles change across time? | [Evidence](ra02/LAB-04_evidence.json) |
+| [05 — Reach Is Not Resonance](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/labs/LAB-05_Reach_Is_Not_Resonance_v0.1.html) | How does the author's declared preference compare with measured listening reach? | [Evidence](ra02/LAB-05_evidence.json) |
+| [06 — Your Architecture of Feeling](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/labs/LAB-06_Your_Architecture_of_Feeling_v0.1.html) | How can a listener explore acoustic neighbours without predicting liking? | [Reproduction results](ra02/RA02_results.json) |
 
 ## Evidence assurance and research boundaries
 

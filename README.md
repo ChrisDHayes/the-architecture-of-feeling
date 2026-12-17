@@ -3,7 +3,7 @@
 
 **An interactive exhibition about four decades of music, creative reinvention and the things data cannot explain about how music feels.**
 
-[Enter the current exhibition (V3.2)](https://chrisdhayes.github.io/the-architecture-of-feeling/) · [Research essay (PDF)](docs/research/essay/manuscript.pdf) · [Design story](research/v4/design/article.md) · [Explore the data](research/v4/DATA.md)
+[Enter the exhibition (V4.0)](https://chrisdhayes.github.io/the-architecture-of-feeling/) · [Research essay](https://chrisdhayes.github.io/the-architecture-of-feeling/research/essay/) · [Design story](https://chrisdhayes.github.io/the-architecture-of-feeling/design/) · [Explore the data](research/v4/DATA.md)
 
 ![The Living Sonic Universe: a radial hierarchy of Depeche Mode recordings, colour-coded acoustic families and an interactive recording inspector.](research/v4/design/images/03_sonic_universe.jpg)
 
@@ -26,11 +26,11 @@ The ambition is to use data as a way of listening more attentively, not to reduc
 
 | Start here | What you'll find |
 | --- | --- |
-| **[Interactive exhibition](https://chrisdhayes.github.io/the-architecture-of-feeling/)** | The published V3.2 narrative experience, from sonic identity and measured exploration to the personal finale, *Home*. |
-| **[Expanded V4 exhibition — standalone HTML](docs/releases/v4.0/index.html)** | The staged release candidate: guided discovery, six research laboratories, the Living Sonic Universe, personal exploration and a photographic Memory Layer. Download the HTML file from GitHub and open it in a browser; it is not yet the live Pages edition. |
-| **[Research essay (PDF)](docs/research/essay/manuscript.pdf)** · [Readable manuscript](research/v4/essay/AOF_Research_Essay_v1/essay.md) | *The Architecture of Feeling: What data reveals about Depeche Mode — and what it cannot.* Methods, findings, references and four original frameworks. Author-review manuscript. |
-| **[Substack design article (draft)](research/v4/design/article.md)** · [Design background](research/v4/design/README.md) | *Designing the Architecture of Feeling: When Data Visualization Becomes an Experience.* The illustrated story of the design decisions and iterations; not yet published on Substack. |
-| **[Research and methodology](research/v4/README.md)** | Six laboratory questions, evidence assurance, provenance, robustness tests, limitations and reproduction instructions. |
+| **[Interactive exhibition](https://chrisdhayes.github.io/the-architecture-of-feeling/)** | The complete expanded V4 narrative, guided discovery, measured sonic exploration and the personal finale, *Home*. |
+| **[Expanded V4 exhibition — open in browser](https://chrisdhayes.github.io/the-architecture-of-feeling/releases/v4.0/)** | The complete versioned exhibition; [standalone HTML source](docs/releases/v4.0/index.html) is available to download. |
+| **[Research essay](https://chrisdhayes.github.io/the-architecture-of-feeling/research/essay/)** · [PDF](docs/research/essay/manuscript.pdf) · [Readable manuscript](research/v4/essay/AOF_Research_Essay_v1/essay.md) | *The Architecture of Feeling: What data reveals about Depeche Mode — and what it cannot.* Methods, findings, references and four original frameworks. Author-review manuscript. |
+| **[Illustrated design article (Substack draft)](https://chrisdhayes.github.io/the-architecture-of-feeling/design/)** · [Markdown draft](research/v4/design/article.md) · [Design background](research/v4/design/README.md) | *Designing the Architecture of Feeling: When Data Visualization Becomes an Experience.* The illustrated story of the design decisions and iterations; not yet published on Substack. |
+| **[Interactive research laboratories](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/)** · [Research and methodology](research/v4/README.md) | Six laboratory questions, evidence assurance, provenance, robustness tests, limitations and reproduction instructions. |
 | **[Data and evidence catalogue](research/v4/DATA.md)** | Browse downloadable CSV/JSON files, recording identifiers, listening observations, results and claim boundaries. |
 
 ## What the research explores
@@ -63,7 +63,7 @@ This is an independent, exploratory, single-artist study, not a peer-reviewed pu
 
 ## Editions and publication status
 
-The public Pages root is configured to retain **V3.2** until the V4 deployment is explicitly approved and verified. The V4 files and companion publications are staged in the repository; GitHub previews Markdown and PDFs, but interactive HTML should be downloaded locally or opened via verified GitHub Pages links after deployment.
+The public Pages root opens **V4.0**. V3.2 and earlier editions remain preserved. Explore the [hosted essay](https://chrisdhayes.github.io/the-architecture-of-feeling/research/essay/), [hosted design case study](https://chrisdhayes.github.io/the-architecture-of-feeling/design/) and [research laboratory portal](https://chrisdhayes.github.io/the-architecture-of-feeling/research/v4/).
 
 - [V3.2 archived preview](https://chrisdhayes.github.io/the-architecture-of-feeling/previews/v3-2-listener-reach/) — original measured narrative baseline
 - [V3.1 measured Sonic DNA](https://chrisdhayes.github.io/the-architecture-of-feeling/previews/v3-1-measured-dna/) — acoustic similarity research

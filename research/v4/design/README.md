@@ -3,9 +3,9 @@
 
 **When Data Visualization Becomes an Experience** — Christopher Hayes
 
-[Read the illustrated Substack article (author-review draft)](article.md) · [Standalone HTML review file](article.html)
+[Read the illustrated Substack article (author-review draft)](article.md) · [Open the illustrated design case study in your browser](https://chrisdhayes.github.io/the-architecture-of-feeling/design/) · [Standalone HTML source](article.html)
 
-The companion article tells the design story: how the project evolved from a visualization into a narrative exhibition, why the earlier V3.2 identity was restored, and how a richer V4 analytical engine was integrated without making the experience feel like a dashboard. The article has not yet been published on Substack. Download the HTML to view its standalone layout in a browser.
+The companion article tells the design story: how the project evolved from a visualization into a narrative exhibition, why the earlier V3.2 identity was restored, and how a richer V4 analytical engine was integrated without making the experience feel like a dashboard. The article has not yet been published on Substack. The hosted case study opens directly in your browser; the HTML source can also be downloaded.
 
 ## The design decisions
 
