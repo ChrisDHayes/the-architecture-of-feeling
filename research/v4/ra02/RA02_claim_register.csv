@@ -1,0 +1,15 @@
+﻿id,claim,classification,tested_evidence,publication_boundary
+C01,Sounds of the Universe lowest observed dispersion,Robust within tested cohort,All 200 weights; lossless-only lowest,No quality or emotion claims
+C02,Ultra highest observed dispersion,Conditional,All 200 weights; all 12 candidates lossy,"Source quality caveat, no lossless estimate"
+C03,Violator to Songs of Faith and Devotion largest consecutive change,Robust within tested balanced-neighbourhood weights,190/200; lossless largest among estimable pairs; strong timbre/harmony emphasis changes winner,Observed eligible pairs; no causal claim
+C04,Violator and Sounds of the Universe acoustically close,Conditional,Balanced centroid distance 0.216664,No direct influence claim
+C05,18 named groups / seven principal families,Reproducible model; exploratory taxonomy,18/18 exact; count depends on cap and weights,Name exact membership; not intrinsic genres
+C06,Local nearest-neighbour relationships,Conditional,Median 86.1% top-ten set overlap across near-balanced draws,Not guaranteed under changed source cohort or strong emphasis
+C07,Junior Painkiller / Pimpf / Jazz Thieves distinctiveness,Conditional,"Three separate baseline winners; sensitivity 114/200, 131/200, 198/200",No composite artistic novelty; lossy caveat
+C08,Onset rate within album associated with reach,Conditional descriptive,"+0.332 exact, +0.271 lossless; global -0.048",Not tempo or causal predictor
+C09,Isolation within album associated negatively with reach,Conditional descriptive,"-0.273 exact, -0.253 lossless",Fixed baseline isolation metric; confounding remains
+C10,Pitch entropy positively associated with global reach,Exploratory,+0.301 exact; +0.079 lossless,Source/cohort sensitivity
+C11,Author favourites higher median reach and repetition,Robust description of tested list,Direction preserved under lossless filtering and inclusion of proxies,"Single declared list, not representative"
+C12,Hidden gems,Exploratory editorial rule,Condemnation global; album list shifts with cohort,Threshold dependent; no objective quality
+C13,Personal discovery suggestions,Reproducible algorithm examples,Full-space distances; no recommendations for missing-only anchors,No validated preference prediction
+C14,"Mood, emotional resonance, creative causation, Memento Mori acoustic measurements",Unsupported by data,"No listener annotations, causal evidence, or eligible Memento Mori features",Do not assert

@@ -1,0 +1,557 @@
+{
+  "checks": [
+    {
+      "check": "Milestone SHA unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Six lab payloads byte identical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original base rows preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Embedded large base64 payloads unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Initialized",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "1440 / Registry counts correct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Canonical extension alias resolves same object",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Missing core alias resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Enjoy the Silence flagged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Pleasure extension not fabricated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / All 148 archived source identifiers populated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / All eligible listening source identifiers populated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Unmeasured source gap stays distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Flagged source hash does not imply eligibility",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / 143 exact studio and 147 eligible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Passport extension has acoustic fingerprint",
+      "pass": true,
+      "detail": "RECORDING INSPECTOR  / \u2665 AUTHOR FAVOURITEBut Not TonightBlack Celebration (edition extension) \u00b7 1986Lossless-tagged candidate \u00b7 Exact listening-ID matchListeners15,634Listens105,899Listens / listener6.77Acoustic fingerprintRobust-normalized values in catalogue IQR units. Visual bars clipped at \u00b13; e"
+    },
+    {
+      "check": "1440 / Extension exception explicitly excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Shared companion extension eligible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Studio-only routes disabled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Scatter extension selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home alternate source IDs shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Passport displays stored hash with limitation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Assurance panels present",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "check": "1440 / Assurance panels collapsed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Setlist conflict and links present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / 23 songs preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Space Between includes extension in actual comparison",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Missing album stays missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Embedded explorer bridge loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe returns to story",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / No uncaught errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "1440 / No horizontal overflow",
+      "pass": true,
+      "detail": "1440"
+    },
+    {
+      "check": "390 / Initialized",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "390 / Registry counts correct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Canonical extension alias resolves same object",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Missing core alias resolves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Enjoy the Silence flagged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Pleasure extension not fabricated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / All 148 archived source identifiers populated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / All eligible listening source identifiers populated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Unmeasured source gap stays distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Flagged source hash does not imply eligibility",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / 143 exact studio and 147 eligible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Passport extension has acoustic fingerprint",
+      "pass": true,
+      "detail": "RECORDING INSPECTOR  / \u2665 AUTHOR FAVOURITEBut Not TonightBlack Celebration (edition extension) \u00b7 1986Lossless-tagged candidate \u00b7 Exact listening-ID matchListeners15,634Listens105,899Listens / listener6.77Acoustic fingerprintRobust-normalized values in catalogue IQR units. Visual bars clipped at \u00b13; e"
+    },
+    {
+      "check": "390 / Extension exception explicitly excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Shared companion extension eligible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Studio-only routes disabled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Scatter extension selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home alternate source IDs shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Passport displays stored hash with limitation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Assurance panels present",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "check": "390 / Assurance panels collapsed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Setlist conflict and links present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / 23 songs preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF D mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF A mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF B mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF C mode active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Space Between includes extension in actual comparison",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Missing album stays missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Embedded explorer bridge loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe returns to story",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / No uncaught errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "390 / No horizontal overflow",
+      "pass": true,
+      "detail": "390"
+    }
+  ],
+  "passed": 110,
+  "total": 110,
+  "test_environment": "Chromium injected HTML (local-file navigation blocked), simulated desktop and mobile viewports; targeted, not comprehensive regression."
+}

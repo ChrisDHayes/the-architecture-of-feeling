@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "name": "RC01_Provenance_Report.md",
+      "sha256": "998915e5ee839e300317c724bcb96ad7e2fe0911db96adf297281e33d3c5cfdd",
+      "bytes": 6771
+    },
+    {
+      "name": "RC1_recording_provenance.csv",
+      "sha256": "54ecb1512bf773e6471e5f53bc5e823838f2a6e4fd2d5beb9fe06f1eb3ca35b1",
+      "bytes": 105354
+    },
+    {
+      "name": "RC01_local_validation.json",
+      "sha256": "6e84b11bcb58cdc39f349ab5aa1e14c3275a19304307808e6a928eab6ec55537",
+      "bytes": 1209
+    },
+    {
+      "name": "RC01_source_reconciliation.json",
+      "sha256": "5c40e1635d880dd8c55e8bdc769eef6c03a4fdfe81efc96755ceb33ddc50563a",
+      "bytes": 1604
+    },
+    {
+      "name": "RC01_browser_validation.json",
+      "sha256": "f6ada18f3d1fd10688fa36d406ead65e0bc714592c44145f39508bf0aca054ec",
+      "bytes": 12088
+    },
+    {
+      "name": "Beta_3_recording_registry.csv",
+      "sha256": "7f6e61823ffb253fec1cea013c6d87485b407fae7f34c2e052f67822e62d4d41",
+      "bytes": 78663
+    },
+    {
+      "name": "RC01_validate.py",
+      "sha256": "470f6a45cca6ac52326af5866abacbc0cf04d4f1998851efd5ea83f089441e3f",
+      "bytes": 7212
+    },
+    {
+      "name": "RC01_build.py",
+      "sha256": "0e417ca0503a3be2bd344763a79c96a004821bcfcc8e9517904c400f4944f534",
+      "bytes": 8400
+    },
+    {
+      "name": "provenance_1.txt",
+      "sha256": "56e1038d7dfa3a545383ac5f32e8fe3276bd95700fb0f5fd80a2fed344703865",
+      "bytes": 5575
+    },
+    {
+      "name": "provenance_2.txt",
+      "sha256": "0cc238d130d2319763d85cc798868b2f5ef65da0276925b167a9adec8128b4d4",
+      "bytes": 5741
+    },
+    {
+      "name": "provenance_3.txt",
+      "sha256": "7ec62c1d15b1d8e230ed52ea07b7bdf813a513b76ee79e8f1a344f726893d0c7",
+      "bytes": 5400
+    }
+  ]
+}

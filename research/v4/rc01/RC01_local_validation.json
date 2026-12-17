@@ -1,0 +1,40 @@
+{
+  "source_commit": "ad7de1b0d8fce24a89097382fe985281d1ba9b97",
+  "source_blob": "ff897e122c946d094ec44620f91394b66b160265",
+  "local_checks": {
+    "batch_1_fingerprint": true,
+    "batch_2_fingerprint": true,
+    "batch_3_fingerprint": true,
+    "beta3_sha256": true,
+    "all_selected_provenance_complete": true,
+    "all_eligible_listening_ids_complete": true,
+    "eligibility_unchanged": true,
+    "base_data_unchanged": true,
+    "embedded_assets_unchanged": true,
+    "known_existing_metadata_matches": true
+  },
+  "counts": {
+    "selectable": 168,
+    "selected_archive_sources": 148,
+    "eligible": 147,
+    "flagged": 1,
+    "exact_listening": 144,
+    "alternate_listening": 3,
+    "missing_or_no_selected_source": 20,
+    "verified_raw_bytes": 0,
+    "verified_masters": 0
+  },
+  "codec_counts": {
+    "flac": 93,
+    "mp3": 43,
+    "alac": 11,
+    "aac": 1
+  },
+  "extractor_counts": {
+    "2.1-beta1": 116,
+    "2.1-beta2": 32
+  },
+  "beta3_sha256": "7420a48e8f26ee79f9fc10ba5fcab2589d605080bf3e24076ebc61bad4ef4f57",
+  "rc1_sha256": "4dd642f8a5cad63d286983d4d01646cf09cc3cccd667b581d6496b04b442efee",
+  "registry_sha256": "54ecb1512bf773e6471e5f53bc5e823838f2a6e4fd2d5beb9fe06f1eb3ca35b1"
+}

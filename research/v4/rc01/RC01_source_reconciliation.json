@@ -1,0 +1,52 @@
+{
+  "commit": "ad7de1b0d8fce24a89097382fe985281d1ba9b97",
+  "files": {
+    "docs/index.html": "ff897e122c946d094ec44620f91394b66b160265",
+    "research/catalogue/data/full_catalogue_167.csv": "beb49012132ee45d9119e115e7e4603912fcc221",
+    "research/popularity/data/sonic_dna_147_crosswalk.csv": "e20651d90d17971499dc1fb889071e0f6f054128",
+    "research/popularity/data/v32_listener_reach_147_provenance.csv": "76c6936629b1c9a730fb9fe9ece1a288a4be3539"
+  },
+  "checks": {
+    "catalogue_size": true,
+    "catalogue_unique": true,
+    "catalogue_metadata": true,
+    "crosswalk_size": true,
+    "crosswalk_unique": true,
+    "crosswalk_identity": true,
+    "crosswalk_eligible": true,
+    "listening_size": true,
+    "listening_unique": true,
+    "listening_exact_and_proxy": true,
+    "unique_selected_mbid": true,
+    "hash_syntax": true,
+    "ten_features": true,
+    "extractor_known": true,
+    "eligible_no_flag": true,
+    "master_status": true,
+    "no_invalid_listening": true
+  },
+  "counts": {
+    "catalogue": 167,
+    "eligible": 147,
+    "observations": 148,
+    "codec": {
+      "flac": 93,
+      "mp3": 43,
+      "alac": 11,
+      "aac": 1
+    },
+    "extractor": {
+      "2.1-beta1": 116,
+      "2.1-beta2": 32
+    },
+    "exact_listening": 144,
+    "alternate_listening": 3,
+    "unique_hashes": 148
+  },
+  "discrepancies": {
+    "catalogue": [],
+    "crosswalk": []
+  },
+  "raw_hashes_recomputed": false,
+  "transfer": "Three compact source batches manually transferred and matched source-side FNV-1a fingerprints. FNV is noncryptographic; this verifies transcription, not raw files."
+}

@@ -1,0 +1,1190 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LAB-01 — The Sonic Architecture of Albums</title><style>
+:root{color-scheme:dark;--bg:#111316;--panel:#191c21;--line:#383d46;--fg:#f3f0ec;--muted:#aeb5c0;--accent:#e18a90;--teal:#91c2b8;--gold:#e4bd82}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,sans-serif}body.light{color-scheme:light;--bg:#f4f0e9;--panel:#fffdf9;--line:#d5d0c8;--fg:#24262c;--muted:#535a66;--accent:#a13950;--teal:#266f66;--gold:#936321}a{color:var(--teal)}button,select{font:inherit;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:8px 12px}button{cursor:pointer}button:hover,button:focus-visible,select:focus-visible{outline:2px solid var(--teal);outline-offset:2px}button[aria-pressed=true]{border-color:var(--teal);color:var(--teal)}header{border-bottom:1px solid var(--line);padding:14px 5vw;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.brand,.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:700}main{max-width:1220px;margin:auto;padding:0 24px 70px}.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;padding:64px 0 36px}h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-size:clamp(40px,6vw,82px);font-weight:400;line-height:1.04;letter-spacing:-.045em;margin:12px 0 22px}h1 em{color:var(--accent);font-weight:400}h2{font-family:Georgia,serif;font-weight:400;line-height:1.2;font-size:clamp(26px,3vw,40px);margin:7px 0 12px}h3{font-weight:600;font-size:17px;margin-bottom:8px}.lead{font-size:18px;max-width:70ch;color:var(--muted)}.hero-art{width:100%;max-height:260px}.small{font-size:12px;color:var(--muted)}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0 40px}.kpi{background:var(--panel);padding:16px}.kpi strong{display:block;font-size:30px;font-weight:500;line-height:1.2}.kpi span{font-size:12px;color:var(--muted)}section{margin:55px 0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0}.split{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}.rankrow{display:grid;grid-template-columns:minmax(130px,1.3fr) minmax(80px,1.4fr) 55px;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 4px;background:transparent}.rankrow.selected{background:color-mix(in srgb,var(--teal) 10%,var(--panel))}.rankrow .name{font-size:13px}.rankrow .name small{display:block;color:var(--muted)}.bartrack{height:14px;border-radius:3px;background:color-mix(in srgb,var(--muted) 12%,transparent);position:relative}.bar{height:100%;background:linear-gradient(90deg,#527e89,#9dc7ba);border-radius:3px}.bar.warn{background:repeating-linear-gradient(125deg,#a45d70,#a45d70 5px,#753c50 5px,#753c50 9px)}.num{text-align:right;font-variant-numeric:tabular-nums;font-size:13px}.quality{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line);margin:12px 0}.quality i{height:100%;display:block}.label{font-size:12px;color:var(--muted)}.metric{font-variant-numeric:tabular-nums;font-size:32px;line-height:1.1;color:var(--teal)}.note{border-left:3px solid var(--gold);padding:10px 12px;background:color-mix(in srgb,var(--gold) 8%,transparent);margin:14px 0;color:var(--fg);font-size:13px}.track{display:grid;grid-template-columns:minmax(120px,1.2fr) 1fr 42px;gap:10px;align-items:center;padding:5px 0;font-size:12px}.trackname{overflow-wrap:anywhere}.dotline{height:14px;position:relative;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat}.dotline i{position:absolute;top:3px;width:8px;height:8px;border-radius:100%;transform:translateX(-50%);background:var(--teal)}.dotline i.lossy{background:var(--accent);border:1px dashed var(--fg)}.axis{display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}.matrixscroll{overflow:auto;max-width:100%}.matrix{border-collapse:separate;border-spacing:3px;table-layout:fixed;width:100%;min-width:680px;font-size:11px}.matrix th{font-weight:500;color:var(--muted);text-align:right;white-space:nowrap}.matrix th:first-child{width:185px}.matrix td{padding:0;text-align:center}.cell{border:none;border-radius:3px;height:31px;width:100%;padding:0;color:#f7f5f2;font-size:10px;font-variant-numeric:tabular-nums}.cell.diag{background:var(--line);color:var(--muted)}.cell:hover,.cell:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.feature{display:grid;grid-template-columns:minmax(105px,1fr) 1.4fr 56px;align-items:center;gap:8px;font-size:12px;padding:6px 0}.diverge{height:22px;background:linear-gradient(90deg,transparent 49.8%,var(--muted) 49.8%,var(--muted) 50.2%,transparent 50.2%);position:relative}.diverge i{position:absolute;height:7px;border-radius:2px}.method{font-size:14px;max-width:85ch}.method p{margin:10px 0}.method li{margin:5px 0}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}.mono{font-variant-numeric:tabular-nums}details{margin-top:12px}summary{cursor:pointer;color:var(--teal)}.scrollnote{display:none}@media(max-width:800px){.hero,.split{grid-template-columns:1fr}.hero{padding-top:40px;gap:18px}.hero-art{max-height:150px}.kpis{grid-template-columns:1fr 1fr}.panel{padding:14px}main{padding:0 14px 45px}.scrollnote{display:block}.rankrow{grid-template-columns:minmax(118px,1.3fr) minmax(60px,1fr) 44px;gap:6px}.compare{grid-template-columns:1fr}.feature{grid-template-columns:115px 1fr 42px}section{margin:42px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><header><div class="brand">The Architecture of Feeling / Independent laboratory / 01</div><button id="theme" aria-pressed="false">Light mode</button></header><main><div class="hero"><div><div class="eyebrow">LAB-01 · Research prototype · Not integrated</div><h1>Fifteen worlds.<br><em>How tightly woven?</em></h1><p class="lead">An album is more than an average. It is a collection of songs that may share an acoustic identity, or pull in very different directions. Here we examine that variation — without confusing sound with feeling.</p></div><svg class="hero-art" viewBox="0 0 360 260" role="img" aria-label="Abstract decorative concentric record grooves"><g fill="none" stroke="currentColor" opacity=".18"><circle cx="180" cy="130" r="118"/><circle cx="180" cy="130" r="100"/><circle cx="180" cy="130" r="82"/><circle cx="180" cy="130" r="64"/><circle cx="180" cy="130" r="46"/></g><g fill="none" stroke-width="2"><path stroke="#91c2b8" d="M63 130A117 117 0 0 1 232 25"/><path stroke="#e18a90" d="M278 111A100 100 0 0 1 101 192"/><path stroke="#e4bd82" d="M110 88A82 82 0 0 1 257 154"/></g><circle cx="180" cy="130" r="25" fill="#9b4c5e"/><circle cx="180" cy="130" r="6" fill="#eee"/><text x="180" y="255" fill="currentColor" opacity=".6" font-size="9" text-anchor="middle" letter-spacing="2">CONCEPTUAL MOTIF · NOT DATA</text></svg></div>
+<div class="kpis"><div class="kpi"><strong>15</strong><span>Studio albums registered</span></div><div class="kpi"><strong>146 / 166</strong><span>Eligible core tracks (88.0%)</span></div><div class="kpi"><strong>102</strong><span>Lossless-tagged candidates</span></div><div class="kpi"><strong>10</strong><span>Measured acoustic descriptors</span></div></div>
+<section id="landscape"><div class="eyebrow">01 / Sonic dispersion</div><h2>Where does an album hold together?</h2><p class="lead">Lower mean pairwise distance suggests greater acoustic cohesion within the observed tracks. Choose an album to investigate its internal variation. Hatched bars identify albums with no lossless-tagged observations.</p><div class="controls"><label for="mode">Evidence lens</label><select id="mode"><option value="score">All eligible · robust scaling</option><option value="lossScore">Lossless-only · same scaling</option><option value="zScore">All eligible · standard scaling</option></select><label for="order">Order</label><select id="order"><option value="rank">Cohesion to dispersion</option><option value="time">Release chronology</option></select></div><div id="lensnote" class="small" aria-live="polite"></div><div class="split"><div class="panel"><div class="axis"><span>MORE COHESIVE</span><span>MORE DISPERSED →</span></div><div id="rank"></div></div><div class="panel" id="inspector" aria-live="polite"></div></div></section>
+<section id="comparison"><div class="eyebrow">02 / Inter-album relationships</div><h2>Different worlds. Shared characteristics.</h2><p class="lead">Compare album-average acoustic profiles using the same robustly scaled ten features. Smaller distances mean closer centroids; they do not imply that individual tracks are identical.</p><div class="panel"><p class="small">Full eligible cohort only. Click a matrix cell to compare two albums. The heat scale encodes centroid distance, not cohesion. Memento Mori has no comparable profile.</p><div class="matrixscroll"><table id="matrix" class="matrix" aria-label="Album centroid distance matrix"></table></div><p class="small scrollnote">Swipe horizontally to see all albums.</p><p class="small">Dark teal = closer · muted rose = farther · dash = same album.</p></div><div class="panel" style="margin-top:16px"><div class="compare"><label>Album A <select id="a" style="width:100%"></select></label><label>Album B <select id="b" style="width:100%"></select></label></div><div id="fingerprint" aria-live="polite"></div></div></section>
+<section id="method"><div class="eyebrow">03 / Evidence contract</div><h2>What the numbers can — and cannot — say.</h2><div class="panel method"><p><strong>Population:</strong> 166 registered studio-core tracks; the 167th entry, But Not Tonight, is an edition extension and excluded only from this lab. Of these, 146 meet the existing V3.2 eligibility filter (matched or lossy, feature parity, ten finite features). Twenty are excluded: seven historical missing candidates, one identity-flagged candidate and twelve tracks outside the archive window. No missing values are treated as zero.</p><p><strong>Distance:</strong> standardize each feature using the median and interquartile range of the 146 eligible core tracks. Use weighted Euclidean distance, with equal weight (25%) for each of four feature families, divided equally among the features in each family. Album dispersion is the mean of every unordered within-album pair. A single-track or empty group has no dispersion estimate.</p><p><strong>Sensitivity:</strong> the lossless-only lens retains the full-cohort normalization and excludes the 44 lossy-tagged candidates. The alternate scaling lens uses full-cohort mean and population standard deviation. Leave-one-out ranges recompute pairwise dispersion after omitting one track at a time; these are descriptive sensitivity ranges, not confidence intervals. Track distances are to their own full-cohort album centroid, including the track itself. Centroid comparison uses rounded standardized album means and therefore approximate distances.</p><p><strong>Limits:</strong> candidate source identity, mastering, encoding, extractor variation, missing tracks, album size and the choice of feature weighting can affect the results. Lossless tagging does not establish studio-master identity. No inference about mood, artistry, experimentation or causal creative choices is warranted. The observed cohort is not a random sample. Values are computed on source precision and displayed from a four-decimal snapshot; no synthetic acoustic values are used.</p><p><strong>Data provenance:</strong> <a href="https://github.com/ChrisDHayes/the-architecture-of-feeling/blob/main/docs/index.html">published V3.2 evidence payload</a> (AOF_V3_EVIDENCE; EXPLORATORY_UNAPPROVED); <a href="https://github.com/ChrisDHayes/the-architecture-of-feeling/blob/main/docs/V3_1_MEASURED_SONIC_DNA.md">measured Sonic DNA methodology</a>; <a href="https://github.com/ChrisDHayes/the-architecture-of-feeling/blob/main/docs/CATALOGUE_EVIDENCE_FINDINGS_2026-11-08.md">catalogue findings</a>; <a href="https://acousticbrainz.org/">AcousticBrainz</a>. No audio or lyrics are hosted.</p><p><a href="lab01_album_statistics.json" download>Derived statistics snapshot (companion file)</a>. This standalone HTML embeds the same derived statistics so interaction works offline.</p></div></section><footer>Christopher Hayes · The Architecture of Feeling · LAB-01 v0.1 · Independent research prototype. V3.2 and Home finale unchanged.</footer></main>
+<script>const A=[
+  {
+    "name": "Speak & Spell",
+    "year": 1981,
+    "total": 11,
+    "n": 9,
+    "loss": 7,
+    "score": 0.9807,
+    "lossScore": 0.7694,
+    "zScore": 1.3047,
+    "loo": [
+      0.8418,
+      1.0409
+    ],
+    "c": [
+      0.621,
+      0.8867,
+      -0.1385,
+      0.4369,
+      -0.0837,
+      -0.0838,
+      -0.356,
+      0.3741,
+      0.1095,
+      0.6342
+    ],
+    "tracks": [
+      [
+        "I Sometimes Wish I Was Dead",
+        0.6312,
+        1
+      ],
+      [
+        "Puppets",
+        0.349,
+        1
+      ],
+      [
+        "Boys Say Go!",
+        0.5165,
+        1
+      ],
+      [
+        "Nodisco",
+        1.2282,
+        0
+      ],
+      [
+        "What's Your Name",
+        0.4715,
+        1
+      ],
+      [
+        "Photographic",
+        0.6744,
+        1
+      ],
+      [
+        "Tora! Tora! Tora!",
+        0.7121,
+        0
+      ],
+      [
+        "Big Muff",
+        0.3988,
+        1
+      ],
+      [
+        "Any Second Now (Voices)",
+        0.8712,
+        1
+      ]
+    ],
+    "missing": [
+      "New Life",
+      "Just Can't Get Enough"
+    ]
+  },
+  {
+    "name": "A Broken Frame",
+    "year": 1982,
+    "total": 10,
+    "n": 9,
+    "loss": 9,
+    "score": 0.8273,
+    "lossScore": 0.8273,
+    "zScore": 1.0532,
+    "loo": [
+      0.7594,
+      0.8688
+    ],
+    "c": [
+      0.032,
+      0.451,
+      -0.2486,
+      -0.26,
+      -0.5236,
+      0.4383,
+      -0.5238,
+      -0.3419,
+      -0.3296,
+      0.4544
+    ],
+    "tracks": [
+      [
+        "Leave in Silence",
+        0.3978,
+        1
+      ],
+      [
+        "My Secret Garden",
+        0.5242,
+        1
+      ],
+      [
+        "Monument",
+        0.5689,
+        1
+      ],
+      [
+        "Nothing to Fear",
+        0.5988,
+        1
+      ],
+      [
+        "See You",
+        0.5902,
+        1
+      ],
+      [
+        "Satellite",
+        0.6628,
+        1
+      ],
+      [
+        "A Photograph of You",
+        0.4707,
+        1
+      ],
+      [
+        "Shouldn't Have Done That",
+        0.8599,
+        1
+      ],
+      [
+        "The Sun & the Rainfall",
+        0.3243,
+        1
+      ]
+    ],
+    "missing": [
+      "The Meaning of Love"
+    ]
+  },
+  {
+    "name": "Construction Time Again",
+    "year": 1983,
+    "total": 9,
+    "n": 9,
+    "loss": 9,
+    "score": 0.8049,
+    "lossScore": 0.8049,
+    "zScore": 1.0284,
+    "loo": [
+      0.7232,
+      0.8551
+    ],
+    "c": [
+      0.0014,
+      0.3513,
+      -0.0082,
+      0.4838,
+      -0.482,
+      -0.4584,
+      -0.1623,
+      0.4633,
+      -0.3446,
+      0.0688
+    ],
+    "tracks": [
+      [
+        "Love, in Itself",
+        0.5412,
+        1
+      ],
+      [
+        "More Than a Party",
+        0.6098,
+        1
+      ],
+      [
+        "Pipeline",
+        0.8785,
+        1
+      ],
+      [
+        "Everything Counts",
+        0.438,
+        1
+      ],
+      [
+        "Two Minute Warning",
+        0.4961,
+        1
+      ],
+      [
+        "Shame",
+        0.5604,
+        1
+      ],
+      [
+        "The Landscape Is Changing",
+        0.2758,
+        1
+      ],
+      [
+        "Told You So",
+        0.4812,
+        1
+      ],
+      [
+        "And Then...",
+        0.5436,
+        1
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Some Great Reward",
+    "year": 1984,
+    "total": 9,
+    "n": 9,
+    "loss": 7,
+    "score": 0.9407,
+    "lossScore": 0.9196,
+    "zScore": 1.2041,
+    "loo": [
+      0.7931,
+      1.0032
+    ],
+    "c": [
+      0.2991,
+      0.0145,
+      -0.1204,
+      0.7942,
+      -0.1475,
+      -0.3989,
+      -0.0095,
+      -0.0037,
+      -0.1947,
+      -0.0605
+    ],
+    "tracks": [
+      [
+        "Something to Do",
+        0.7569,
+        1
+      ],
+      [
+        "Lie to Me",
+        0.6054,
+        0
+      ],
+      [
+        "People Are People",
+        0.5815,
+        1
+      ],
+      [
+        "It Doesn't Matter",
+        0.7652,
+        0
+      ],
+      [
+        "Stories of Old",
+        0.3083,
+        1
+      ],
+      [
+        "Somebody",
+        1.2369,
+        1
+      ],
+      [
+        "Master and Servant",
+        0.6683,
+        1
+      ],
+      [
+        "If You Want",
+        0.3394,
+        1
+      ],
+      [
+        "Blasphemous Rumours",
+        0.3145,
+        1
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Black Celebration",
+    "year": 1986,
+    "total": 11,
+    "n": 11,
+    "loss": 11,
+    "score": 1.1043,
+    "lossScore": 1.1043,
+    "zScore": 1.4292,
+    "loo": [
+      1.0567,
+      1.1307
+    ],
+    "c": [
+      0.1684,
+      -0.2159,
+      -0.0042,
+      0.3869,
+      -0.558,
+      -0.5341,
+      -0.3674,
+      -0.2123,
+      -1.1707,
+      0.3634
+    ],
+    "tracks": [
+      [
+        "Black Celebration",
+        0.8249,
+        1
+      ],
+      [
+        "Fly on the Windscreen (Final)",
+        0.6164,
+        1
+      ],
+      [
+        "A Question of Lust",
+        0.7031,
+        1
+      ],
+      [
+        "Sometimes",
+        1.04,
+        1
+      ],
+      [
+        "It Doesn't Matter Two",
+        0.5884,
+        1
+      ],
+      [
+        "A Question of Time",
+        0.9502,
+        1
+      ],
+      [
+        "Stripped",
+        0.8115,
+        1
+      ],
+      [
+        "Here Is the House",
+        0.7019,
+        1
+      ],
+      [
+        "World Full of Nothing",
+        0.768,
+        1
+      ],
+      [
+        "Dressed in Black",
+        0.6976,
+        1
+      ],
+      [
+        "New Dress",
+        0.5929,
+        1
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Music for the Masses",
+    "year": 1987,
+    "total": 10,
+    "n": 10,
+    "loss": 10,
+    "score": 0.9958,
+    "lossScore": 0.9958,
+    "zScore": 1.2466,
+    "loo": [
+      0.779,
+      1.0589
+    ],
+    "c": [
+      -0.2102,
+      -0.3689,
+      0.0438,
+      0.4052,
+      -0.3598,
+      -0.6785,
+      -0.191,
+      -0.3017,
+      -0.3393,
+      0.3919
+    ],
+    "tracks": [
+      [
+        "Never Let Me Down Again",
+        0.497,
+        1
+      ],
+      [
+        "The Things You Said",
+        0.7116,
+        1
+      ],
+      [
+        "Strangelove",
+        0.67,
+        1
+      ],
+      [
+        "Sacred",
+        0.2405,
+        1
+      ],
+      [
+        "Little 15",
+        0.5159,
+        1
+      ],
+      [
+        "Behind the Wheel",
+        0.5363,
+        1
+      ],
+      [
+        "I Want You Now",
+        0.4159,
+        1
+      ],
+      [
+        "To Have and to Hold",
+        0.6605,
+        1
+      ],
+      [
+        "Nothing",
+        0.6567,
+        1
+      ],
+      [
+        "Pimpf",
+        1.618,
+        1
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Violator",
+    "year": 1990,
+    "total": 9,
+    "n": 8,
+    "loss": 6,
+    "score": 0.7269,
+    "lossScore": 0.816,
+    "zScore": 0.9493,
+    "loo": [
+      0.506,
+      0.7792
+    ],
+    "c": [
+      0.0214,
+      0.4856,
+      -0.1672,
+      0.3259,
+      -0.0801,
+      -0.0306,
+      0.1008,
+      -0.0225,
+      0.3047,
+      -0.1632
+    ],
+    "tracks": [
+      [
+        "World in My Eyes",
+        0.4427,
+        0
+      ],
+      [
+        "Sweetest Perfection",
+        0.4986,
+        1
+      ],
+      [
+        "Personal Jesus",
+        0.4173,
+        1
+      ],
+      [
+        "Halo",
+        0.2428,
+        0
+      ],
+      [
+        "Waiting for the Night",
+        1.1871,
+        1
+      ],
+      [
+        "Policy of Truth",
+        0.3338,
+        1
+      ],
+      [
+        "Blue Dress",
+        0.2625,
+        1
+      ],
+      [
+        "Clean",
+        0.3638,
+        1
+      ]
+    ],
+    "missing": [
+      "Enjoy the Silence (identity flagged)"
+    ]
+  },
+  {
+    "name": "Songs of Faith and Devotion",
+    "year": 1993,
+    "total": 10,
+    "n": 9,
+    "loss": 8,
+    "score": 0.8853,
+    "lossScore": 0.9259,
+    "zScore": 1.0665,
+    "loo": [
+      0.7894,
+      0.9259
+    ],
+    "c": [
+      -0.1148,
+      -0.862,
+      0.2462,
+      -0.4191,
+      0.3325,
+      0.2174,
+      0.4569,
+      0.1977,
+      -1.3521,
+      1.0871
+    ],
+    "tracks": [
+      [
+        "Walking in My Shoes",
+        0.6009,
+        1
+      ],
+      [
+        "Condemnation",
+        0.3694,
+        1
+      ],
+      [
+        "Mercy in You",
+        0.7135,
+        1
+      ],
+      [
+        "Judas",
+        0.5363,
+        1
+      ],
+      [
+        "In Your Room",
+        0.5315,
+        1
+      ],
+      [
+        "Get Right with Me",
+        0.9911,
+        1
+      ],
+      [
+        "Rush",
+        0.3882,
+        0
+      ],
+      [
+        "One Caress",
+        0.7832,
+        1
+      ],
+      [
+        "Higher Love",
+        0.3904,
+        1
+      ]
+    ],
+    "missing": [
+      "I Feel You"
+    ]
+  },
+  {
+    "name": "Ultra",
+    "year": 1997,
+    "total": 12,
+    "n": 12,
+    "loss": 0,
+    "score": 1.3898,
+    "lossScore": null,
+    "zScore": 1.7071,
+    "loo": [
+      1.2958,
+      1.4573
+    ],
+    "c": [
+      0.0567,
+      -0.1758,
+      -0.2016,
+      -0.2497,
+      0.3179,
+      0.8603,
+      0.3416,
+      0.5424,
+      -0.7434,
+      1.2219
+    ],
+    "tracks": [
+      [
+        "Barrel of a Gun",
+        0.8526,
+        0
+      ],
+      [
+        "The Love Thieves",
+        0.6283,
+        0
+      ],
+      [
+        "Home",
+        0.7617,
+        0
+      ],
+      [
+        "It's No Good",
+        1.0567,
+        0
+      ],
+      [
+        "Uselink",
+        1.2264,
+        0
+      ],
+      [
+        "Useless",
+        0.8913,
+        0
+      ],
+      [
+        "Sister of Night",
+        0.4829,
+        0
+      ],
+      [
+        "Jazz Thieves",
+        1.4906,
+        0
+      ],
+      [
+        "Freestate",
+        0.5622,
+        0
+      ],
+      [
+        "The Bottom Line",
+        0.5805,
+        0
+      ],
+      [
+        "Insight",
+        1.403,
+        0
+      ],
+      [
+        "Junior Painkiller",
+        1.3826,
+        0
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Exciter",
+    "year": 2001,
+    "total": 13,
+    "n": 12,
+    "loss": 0,
+    "score": 0.9667,
+    "lossScore": null,
+    "zScore": 1.1638,
+    "loo": [
+      0.9109,
+      1.0101
+    ],
+    "c": [
+      -0.1897,
+      -0.0691,
+      0.3088,
+      -0.4297,
+      2.0693,
+      1.1747,
+      0.8447,
+      0.8184,
+      -0.0988,
+      0.0255
+    ],
+    "tracks": [
+      [
+        "Dream On",
+        0.5138,
+        0
+      ],
+      [
+        "Shine",
+        0.3026,
+        0
+      ],
+      [
+        "The Sweetest Condition",
+        0.5449,
+        0
+      ],
+      [
+        "When the Body Speaks",
+        0.7673,
+        0
+      ],
+      [
+        "The Dead of Night",
+        0.6949,
+        0
+      ],
+      [
+        "Lovetheme",
+        1.0193,
+        0
+      ],
+      [
+        "Comatose",
+        0.6962,
+        0
+      ],
+      [
+        "I Feel Loved",
+        0.7462,
+        0
+      ],
+      [
+        "Breathe",
+        0.3968,
+        0
+      ],
+      [
+        "Easy Tiger",
+        0.9451,
+        0
+      ],
+      [
+        "I Am You",
+        0.4652,
+        0
+      ],
+      [
+        "Goodnight Lovers",
+        0.7355,
+        0
+      ]
+    ],
+    "missing": [
+      "Freelove"
+    ]
+  },
+  {
+    "name": "Playing the Angel",
+    "year": 2005,
+    "total": 12,
+    "n": 12,
+    "loss": 1,
+    "score": 0.9101,
+    "lossScore": null,
+    "zScore": 1.1747,
+    "loo": [
+      0.8396,
+      0.9476
+    ],
+    "c": [
+      -0.0267,
+      -0.3355,
+      -0.2028,
+      -0.4982,
+      0.8438,
+      0.3172,
+      0.5889,
+      0.7265,
+      -0.9159,
+      0.1294
+    ],
+    "tracks": [
+      [
+        "A Pain That I'm Used To",
+        0.7122,
+        0
+      ],
+      [
+        "John the Revelator",
+        0.543,
+        0
+      ],
+      [
+        "Suffer Well",
+        0.7801,
+        1
+      ],
+      [
+        "The Sinner in Me",
+        0.6675,
+        0
+      ],
+      [
+        "Precious",
+        0.5879,
+        0
+      ],
+      [
+        "Macro",
+        0.6169,
+        0
+      ],
+      [
+        "I Want It All",
+        0.5556,
+        0
+      ],
+      [
+        "Nothing's Impossible",
+        0.2948,
+        0
+      ],
+      [
+        "Introspectre",
+        1.0512,
+        0
+      ],
+      [
+        "Damaged People",
+        0.4591,
+        0
+      ],
+      [
+        "Lilian",
+        0.4828,
+        0
+      ],
+      [
+        "The Darkest Star",
+        0.7137,
+        0
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Sounds of the Universe",
+    "year": 2009,
+    "total": 13,
+    "n": 11,
+    "loss": 10,
+    "score": 0.6418,
+    "lossScore": 0.5863,
+    "zScore": 0.8672,
+    "loo": [
+      0.5863,
+      0.6791
+    ],
+    "c": [
+      0.0263,
+      -0.0779,
+      -0.0297,
+      0.1611,
+      0.0273,
+      0.0968,
+      0.0103,
+      -0.2352,
+      0.2229,
+      -0.3966
+    ],
+    "tracks": [
+      [
+        "In Chains",
+        0.5479,
+        1
+      ],
+      [
+        "Hole to Feed",
+        0.4435,
+        1
+      ],
+      [
+        "Fragile Tension",
+        0.3342,
+        1
+      ],
+      [
+        "Little Soul",
+        0.1117,
+        1
+      ],
+      [
+        "In Sympathy",
+        0.3214,
+        1
+      ],
+      [
+        "Peace",
+        0.3956,
+        1
+      ],
+      [
+        "Come Back",
+        0.6109,
+        1
+      ],
+      [
+        "Spacewalker",
+        0.4651,
+        1
+      ],
+      [
+        "Perfect",
+        0.2577,
+        1
+      ],
+      [
+        "Jezebel",
+        0.4573,
+        1
+      ],
+      [
+        "Corrupt",
+        0.7256,
+        0
+      ]
+    ],
+    "missing": [
+      "Wrong",
+      "Miles Away / The Truth Is"
+    ]
+  },
+  {
+    "name": "Delta Machine",
+    "year": 2013,
+    "total": 13,
+    "n": 13,
+    "loss": 12,
+    "score": 0.8303,
+    "lossScore": 0.8529,
+    "zScore": 1.03,
+    "loo": [
+      0.7754,
+      0.8586
+    ],
+    "c": [
+      0.2081,
+      0.0606,
+      -0.081,
+      -0.0768,
+      0.1674,
+      0.568,
+      -0.3001,
+      -0.1547,
+      0.207,
+      -0.2345
+    ],
+    "tracks": [
+      [
+        "Welcome to My World",
+        0.7786,
+        1
+      ],
+      [
+        "Angel",
+        0.3445,
+        1
+      ],
+      [
+        "Heaven",
+        0.4271,
+        0
+      ],
+      [
+        "Secret to the End",
+        0.6429,
+        1
+      ],
+      [
+        "My Little Universe",
+        0.9293,
+        1
+      ],
+      [
+        "Slow",
+        0.3355,
+        1
+      ],
+      [
+        "Broken",
+        0.4922,
+        1
+      ],
+      [
+        "The Child Inside",
+        0.9003,
+        1
+      ],
+      [
+        "Soft Touch / Raw Nerve",
+        0.6066,
+        1
+      ],
+      [
+        "Should Be Higher",
+        0.4492,
+        1
+      ],
+      [
+        "Alone",
+        0.413,
+        1
+      ],
+      [
+        "Soothe My Soul",
+        0.3622,
+        1
+      ],
+      [
+        "Goodbye",
+        0.6337,
+        1
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Spirit",
+    "year": 2017,
+    "total": 12,
+    "n": 12,
+    "loss": 12,
+    "score": 0.7987,
+    "lossScore": 0.7987,
+    "zScore": 1.0403,
+    "loo": [
+      0.6836,
+      0.8403
+    ],
+    "c": [
+      -0.1206,
+      -0.2348,
+      -0.0345,
+      -0.0242,
+      0.2,
+      0.1434,
+      -0.1055,
+      -0.3465,
+      0.0853,
+      -0.4029
+    ],
+    "tracks": [
+      [
+        "Going Backwards",
+        0.2864,
+        1
+      ],
+      [
+        "Where's the Revolution",
+        0.4395,
+        1
+      ],
+      [
+        "The Worst Crime",
+        0.6887,
+        1
+      ],
+      [
+        "Scum",
+        0.4649,
+        1
+      ],
+      [
+        "You Move",
+        0.4672,
+        1
+      ],
+      [
+        "Cover Me",
+        0.4594,
+        1
+      ],
+      [
+        "Eternal",
+        1.1987,
+        1
+      ],
+      [
+        "Poison Heart",
+        0.4056,
+        1
+      ],
+      [
+        "So Much Love",
+        0.689,
+        1
+      ],
+      [
+        "Poorman",
+        0.2465,
+        1
+      ],
+      [
+        "No More (This Is the Last Time)",
+        0.4728,
+        1
+      ],
+      [
+        "Fail",
+        0.6068,
+        1
+      ]
+    ],
+    "missing": []
+  },
+  {
+    "name": "Memento Mori",
+    "year": 2023,
+    "total": 12,
+    "n": 0,
+    "loss": 0,
+    "score": null,
+    "lossScore": null,
+    "zScore": null,
+    "loo": null,
+    "c": null,
+    "tracks": [],
+    "missing": [
+      "My Cosmos Is Mine",
+      "Wagging Tongue",
+      "Ghosts Again",
+      "Don't Say You Love Me",
+      "My Favourite Stranger",
+      "Soul with Me",
+      "Caroline's Monkey",
+      "Before We Drown",
+      "People Are Good",
+      "Always You",
+      "Speak to Me",
+      "Never Let Me Go"
+    ]
+  }
+];const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),fmt=x=>x==null?'—':x.toFixed(3);let selected=11;const names=['Estimated tempo','Onset rate','Beat histogram spread','Spectral centroid','Spectral flux','Bark-band flatness','Pitch-class entropy','Chord change proxy','Algorithmic loudness','Dynamic complexity'];const wt=[1/12,1/12,1/12,1/12,1/12,1/12,1/8,1/8,1/8,1/8],dist=(a,b)=>Math.sqrt(a.reduce((s,x,i)=>s+wt[i]*(x-b[i])**2,0));const lenses={score:'146 eligible studio-core observations. Robust median/IQR scaling.',lossScore:'102 lossless-tagged observations. Three albums have fewer than two such candidates, plus Memento Mori has none.',zScore:'146 observations. Mean/standard-deviation scaling; compare ranks, not magnitudes with the robust lens.'};function render(){const mode=$('mode').value,order=$('order').value,max=mode==='zScore'?1.8:1.5;$('lensnote').textContent=lenses[mode];let list=A.map((a,i)=>({a,i}));if(order==='rank')list.sort((x,y)=>(x.a[mode]??Infinity)-(y.a[mode]??Infinity));$('rank').innerHTML=list.map(({a,i})=>`<button class="rankrow ${i===selected?'selected':''}" aria-pressed="${i===selected}" data-i="${i}" aria-label="${esc(a.name)}, dispersion ${fmt(a[mode])}, select album"><span class="name">${esc(a.name)}<small>${a.year} · ${mode==='lossScore'?a.loss:a.n}/${a.total} tracks</small></span><span class="bartrack">${a[mode]!=null?`<span class="bar ${a.loss===0?'warn':''}" style="display:block;width:${a[mode]/max*100}%"></span>`:''}</span><span class="num">${fmt(a[mode])}</span></button>`).join('');document.querySelectorAll('.rankrow').forEach(b=>b.onclick=()=>{selected=+b.dataset.i;render();document.querySelector(`.rankrow[data-i="${selected}"]`)?.focus()});inspect()}
+function inspect(){const a=A[selected],mode=$('mode').value,tracks=[...a.tracks].sort((x,y)=>x[1]-y[1]),warning=a.name==='Memento Mori'?'AcousticBrainz stopped accepting submissions before this album was released. No acoustic profile is assigned.':a.loss===0?'All eligible recordings for this album are lossy-tagged; lossless-only confirmation is unavailable.':a.loss===1?'Only one lossless-tagged recording is available; a pairwise dispersion estimate is impossible.':a.n<a.total?'Incomplete coverage: the omitted songs could alter the result.':'Complete registered-track coverage, but candidate mastering and source identity remain provisional.';$('inspector').innerHTML=`<div class="eyebrow">Album evidence receipt · ${a.year}</div><h2 style="font-size:28px">${esc(a.name)}</h2><div class="metric">${fmt(a[mode])}</div><div class="label">Selected-lens dispersion · ${mode==='lossScore'?a.loss:a.n} / ${a.total} tracks</div><div class="quality" aria-label="${a.loss} lossless, ${a.n-a.loss} lossy, ${a.total-a.n} excluded"><i style="width:${a.loss/a.total*100}%;background:#6faaa0"></i><i style="width:${(a.n-a.loss)/a.total*100}%;background:#b96175"></i></div><p class="small">${a.loss} lossless-tagged · ${a.n-a.loss} lossy · ${a.total-a.n} excluded</p><div class="note">${warning}</div>${a.loo?`<p class="small">All-candidate robust score <strong>${fmt(a.score)}</strong> · leave-one-out range <strong>${fmt(a.loo[0])}–${fmt(a.loo[1])}</strong></p><h3 style="margin-top:20px">Which tracks depart from the album centre?</h3><p class="small">All eligible, robust normalization; independent of the dispersion lens above. Teal = lossless-tagged; rose = lossy.</p><div class="axis" style="padding:10px 42px 0 0"><span>0</span><span>1.7 distance units</span></div>${tracks.map(t=>`<div class="track"><span class="trackname">${esc(t[0])}</span><span class="dotline" title="${esc(t[0])}: ${fmt(t[1])}, ${t[2]?'lossless-tagged':'lossy'}"><i class="${t[2]?'':'lossy'}" style="left:${t[1]/1.7*100}%"></i></span><span class="num">${fmt(t[1])}</span></div>`).join('')}`:''}${a.missing.length?`<details><summary>Excluded tracks (${a.missing.length})</summary><p class="small">${a.missing.map(esc).join(' · ')}</p></details>`:''}`}
+const valid=A.map((a,i)=>({a,i})).filter(x=>x.a.c);const short=['S&S','ABF','CTA','SGR','BC','MFTM','V','SOFAD','U','E','PTA','SOTU','DM','S'];const maxD=Math.max(...valid.flatMap(x=>valid.map(y=>dist(x.a.c,y.a.c))));function matrix(){let html='<thead><tr><th scope="col">Album</th>'+valid.map(({a,i})=>`<th scope="col" title="${esc(a.name)}">${short[i]}</th>`).join('')+'</tr></thead><tbody>';for(const {a,i} of valid){html+=`<tr><th scope="row">${esc(a.name)}</th>`;for(const {a:b,i:j} of valid){let d=dist(a.c,b.c),t=d/maxD,r=Math.round(42+101*t),g=Math.round(112-50*t),bl=Math.round(107-24*t);html+=`<td><button class="cell ${i===j?'diag':''}" ${i===j?'disabled':''} data-a="${i}" data-b="${j}" title="${esc(a.name)} / ${esc(b.name)}: ${fmt(d)}" aria-label="${esc(a.name)} compared with ${esc(b.name)}: ${fmt(d)}" style="${i===j?'':`background:rgb(${r},${g},${bl})`}">${i===j?'—':d.toFixed(2)}</button></td>`}html+='</tr>'} $('matrix').innerHTML=html+'</tbody>';document.querySelectorAll('.cell:not(:disabled)').forEach(b=>b.onclick=()=>{$('a').value=b.dataset.a;$('b').value=b.dataset.b;fingerprint()});const options=valid.map(({a,i})=>`<option value="${i}">${esc(a.name)}</option>`).join('');$('a').innerHTML=options;$('b').innerHTML=options;$('a').value=6;$('b').value=8;fingerprint()}
+function fingerprint(){const a=A[+$('a').value],b=A[+$('b').value];$('fingerprint').innerHTML=`<div class="metric">${fmt(dist(a.c,b.c))}</div><p class="label">Approximate centroid distance</p><p class="small" style="margin:12px 0"><span style="color:var(--teal)">● ${esc(a.name)}</span> &nbsp; <span style="color:var(--accent)">● ${esc(b.name)}</span> · Negative / positive values are below / above the overall catalogue median, in IQR units.</p><div class="axis"><span>−2.2 IQR</span><span>Median</span><span>+2.2 IQR</span></div>${names.map((n,i)=>{const bar=(v,color,top)=>`<i style="left:${50+Math.min(0,v)/2.2*50}%;width:${Math.abs(v)/2.2*50}%;background:${color};top:${top}px"></i>`;return `<div class="feature"><span>${n}</span><span class="diverge">${bar(a.c[i],'var(--teal)',3)}${bar(b.c[i],'var(--accent)',13)}</span><span class="small mono" style="text-align:right">${a.c[i].toFixed(2)} / ${b.c[i].toFixed(2)}</span></div>`}).join('')}`}
+$('mode').onchange=render;$('order').onchange=render;$('a').onchange=fingerprint;$('b').onchange=fingerprint;$('theme').onclick=()=>{const l=document.body.classList.toggle('light');$('theme').textContent=l?'Dark mode':'Light mode';$('theme').setAttribute('aria-pressed',l)};render();matrix();</script></body></html>
