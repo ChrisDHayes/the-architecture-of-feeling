@@ -1,0 +1,1739 @@
+{
+  "candidate": "The_Architecture_of_Feeling_V4_0_RC1_Experience_Assurance.html",
+  "sha256": "ab20ccf7fc05a43d2fff69159610796e40f5f9c95a53af7e4431ddf3bbc4a8de",
+  "checks": [
+    {
+      "check": "All embedded large payloads preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Frozen acoustic and laboratory data preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Registry counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Navigation targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Unique element IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Named form controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Named dialogs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / First keyboard target skip link",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Skip link focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Dark text accent contrast on raised surface",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Light mode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Light mode fit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Reduced motion root",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-flow scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-flow scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-flow scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-flow scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-plate scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-plate scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-plate scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-plate scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-tree scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-tree scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-tree scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-tree scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-space scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-space scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-space scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ns-space scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ln-discovery scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ln-discovery scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ln-discovery scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / ln-discovery scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Memory scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Memory scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Memory scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Memory scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Memory scroll 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Memory scroll 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Photo expands",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Photo close restores focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home scroll 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Home convergence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AA mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SJ mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / SD mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / BE mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / HG mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / AF mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Shared lossless scope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Subtraction toggles layer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Space measured extension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Expanded modal semantics and background inert",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Keyboard stays in expanded view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Expanded view closes and restores background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Companion opens from expanded view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Named family opens explorer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe search",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe focusBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe nearBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe allBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe rotate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe reset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe balance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe colour",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe reach",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe scope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Universe closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / 29 favourites",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / afSVG actual download",
+      "passed": true,
+      "detail": "7542 bytes"
+    },
+    {
+      "check": "1440 / afPNG actual download",
+      "passed": true,
+      "detail": "586699 bytes"
+    },
+    {
+      "check": "1440 / afText actual download",
+      "passed": true,
+      "detail": "1177 bytes"
+    },
+    {
+      "check": "1440 / Portrait share payload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 1 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 1 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 2 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 2 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 3 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 3 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 4 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 4 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 5 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 5 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 6 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / Lab 6 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1440 / No uncaught JS errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "1440 / No horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Registry counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Navigation targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Unique element IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Named form controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Named dialogs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / First keyboard target skip link",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Skip link focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Dark text accent contrast on raised surface",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Light mode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Light mode fit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Reduced motion root",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Mobile menu opens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Mobile menu closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-flow scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-flow scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-flow scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-flow scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-plate scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-plate scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-plate scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-plate scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-tree scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-tree scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-tree scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-tree scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-space scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-space scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-space scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ns-space scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ln-discovery scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ln-discovery scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ln-discovery scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / ln-discovery scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Memory scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Memory scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Memory scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Memory scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Memory scroll 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Memory scroll 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Photo expands",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Photo close restores focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home scroll 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Home convergence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AA mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AA mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AA mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AA mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SJ mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SJ mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SJ mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SJ mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SD mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SD mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SD mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / SD mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / BE mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / BE mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / BE mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / BE mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / HG mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / HG mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / HG mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / HG mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AF mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AF mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AF mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / AF mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Shared lossless scope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Subtraction toggles layer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Space measured extension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Expanded modal semantics and background inert",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Keyboard stays in expanded view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Expanded view closes and restores background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Companion opens from expanded view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Named family opens explorer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe search",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe focusBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe nearBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe allBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe rotate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe reset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe balance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe colour",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe reach",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe scope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Universe closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / 29 favourites",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / afSVG actual download",
+      "passed": true,
+      "detail": "7542 bytes"
+    },
+    {
+      "check": "768 / afPNG actual download",
+      "passed": true,
+      "detail": "586699 bytes"
+    },
+    {
+      "check": "768 / afText actual download",
+      "passed": true,
+      "detail": "1177 bytes"
+    },
+    {
+      "check": "768 / Portrait share payload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 1 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 1 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 2 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 2 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 3 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 3 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 4 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 4 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 5 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 5 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 6 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / Lab 6 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "768 / No uncaught JS errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "768 / No horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Registry counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Navigation targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Unique element IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Named form controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Named dialogs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / First keyboard target skip link",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Skip link focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Dark text accent contrast on raised surface",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Light mode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Light mode fit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Reduced motion root",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Mobile menu opens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Mobile menu closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-flow scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-flow scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-flow scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-flow scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-plate scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-plate scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-plate scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-plate scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-tree scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-tree scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-tree scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-tree scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-space scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-space scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-space scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ns-space scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ln-discovery scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ln-discovery scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ln-discovery scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / ln-discovery scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Memory scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Memory scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Memory scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Memory scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Memory scroll 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Memory scroll 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Photo expands",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Photo close restores focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home scroll 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Home convergence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AA mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SJ mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / SD mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / BE mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / HG mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF mode D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF mode A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF mode B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / AF mode C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Shared lossless scope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Subtraction toggles layer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Space measured extension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Expanded modal semantics and background inert",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Keyboard stays in expanded view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Expanded view closes and restores background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Companion opens from expanded view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Named family opens explorer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe search",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe focusBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe nearBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe allBtn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe rotate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe reset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe balance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe colour",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe reach",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe scope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Universe closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / 29 favourites",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / afSVG actual download",
+      "passed": true,
+      "detail": "7542 bytes"
+    },
+    {
+      "check": "390 / afPNG actual download",
+      "passed": true,
+      "detail": "586699 bytes"
+    },
+    {
+      "check": "390 / afText actual download",
+      "passed": true,
+      "detail": "1177 bytes"
+    },
+    {
+      "check": "390 / Portrait share payload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 1 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 1 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 2 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 2 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 3 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 3 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 4 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 4 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 5 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 5 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 6 loads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / Lab 6 closes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "390 / No uncaught JS errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "390 / No horizontal overflow",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": 342,
+  "total": 342,
+  "performance_injected": [
+    {
+      "width": 1440,
+      "height": 900,
+      "load_plus_120ms_ms": 1233,
+      "dom_nodes": 8270
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "load_plus_120ms_ms": 618,
+      "dom_nodes": 8270
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "load_plus_120ms_ms": 718,
+      "dom_nodes": 8270
+    }
+  ],
+  "environment": "Chromium injected HTML; viewport simulations, real scrolling/keyboard, DOM activation, download events. No hosted network or physical devices."
+}

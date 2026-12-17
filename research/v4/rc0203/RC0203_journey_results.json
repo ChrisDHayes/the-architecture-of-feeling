@@ -1,0 +1,223 @@
+{
+  "sha256": "ab20ccf7fc05a43d2fff69159610796e40f5f9c95a53af7e4431ddf3bbc4a8de",
+  "checks": [
+    {
+      "width": 1440,
+      "check": "Prologue scene 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "check": "Prologue scene 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "check": "Prologue scene 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "check": "Prologue scene 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "check": "Passport search finds edition extension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "check": "Shared selection updates Passport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "check": "Companion shows same selection",
+      "passed": true,
+      "detail": "But Not Tonight"
+    },
+    {
+      "width": 1440,
+      "check": "Missing-data song can be selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "check": "Page fits viewport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Prologue scene 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Prologue scene 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Prologue scene 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Prologue scene 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Passport search finds edition extension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Shared selection updates Passport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Companion shows same selection",
+      "passed": true,
+      "detail": "But Not Tonight"
+    },
+    {
+      "width": 768,
+      "check": "Missing-data song can be selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "check": "Page fits viewport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Prologue scene 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Prologue scene 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Prologue scene 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Prologue scene 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Passport search finds edition extension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Shared selection updates Passport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Companion shows same selection",
+      "passed": true,
+      "detail": "But Not Tonight"
+    },
+    {
+      "width": 390,
+      "check": "Missing-data song can be selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "check": "Page fits viewport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Prologue scene 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Prologue scene 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Prologue scene 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Prologue scene 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Passport search finds edition extension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Shared selection updates Passport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Companion shows same selection",
+      "passed": true,
+      "detail": "But Not Tonight"
+    },
+    {
+      "width": 320,
+      "check": "Missing-data song can be selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "check": "Page fits viewport",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": 36,
+  "total": 36
+}

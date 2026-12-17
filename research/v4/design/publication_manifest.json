@@ -1,0 +1,42 @@
+{
+  "status": "private author-review draft",
+  "source_candidate": "The_Architecture_of_Feeling_V4_0_RC1_Experience_Assurance.html",
+  "current_public": "https://chrisdhayes.github.io/the-architecture-of-feeling/",
+  "future_chapter_links": {
+    "story": "#opening",
+    "evolution": "#evolution",
+    "sonic_universe": "#identity",
+    "space_between": "#identity",
+    "personal_discovery": "#discovery",
+    "memory_and_home": "#home",
+    "research": "#research"
+  },
+  "note": "Anchors verified in local RC1. Do not append them to the current V3.2 URL; activate after RC05 verifies deployed V4 paths. No private family portraits included in article assets; stage photo retained for author review.",
+  "images": [
+    {
+      "asset": "01_return_to_identity.jpg",
+      "source": "beta2_hero_1440.png + enhanced_hero_1440.png",
+      "sha256": "4aedeadd2650e6d76da69a7edf7fcaa9dc60ccaf60a133c53dc429f44c0a91d4"
+    },
+    {
+      "asset": "02_scroll_to_discovery.jpg",
+      "source": "living_flow_1440.png",
+      "sha256": "4088d0285cf3294fa43da133ea6728d3051f63f4a11398bbab282a7310410961"
+    },
+    {
+      "asset": "03_sonic_universe.jpg",
+      "source": "named_universe_1440.png",
+      "sha256": "ade72ccc88699cf34f29ba18729667610e1daebecaf4a571bc266374d429ff3b"
+    },
+    {
+      "asset": "04_space_between.jpg",
+      "source": "guided_space_1440.png",
+      "sha256": "d6c57ef5c86c380bd09f629b54af658bae8456830dfd67e4260ba6ce4c5ebc82"
+    },
+    {
+      "asset": "05_memory_layer.jpg",
+      "source": "memory_layer_1440.png",
+      "sha256": "b4bc2dd4860aee5a4b5620c2480aba1f0ec3d8a77950d63afab1e79aefcfc0e7"
+    }
+  ]
+}
