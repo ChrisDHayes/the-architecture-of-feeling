@@ -1,7 +1,7 @@
 {
   "schema": "aof.pages.release.v1",
   "base_commit": "ad7de1b0d8fce24a89097382fe985281d1ba9b97",
-  "active_edition": "v3.2",
+  "active_edition": "v4.0",
   "legacy_git_blobs": {
     "index.html": "ff897e122c946d094ec44620f91394b66b160265",
     "archive/v2-9/index.html": "ed955f90f2afca08a87301375d2471bb58464816",
@@ -57,5 +57,5 @@
     "method": "method",
     "home-finale": "home-finale"
   },
-  "v4_assets_approved": false
+  "v4_assets_approved": true
 }
